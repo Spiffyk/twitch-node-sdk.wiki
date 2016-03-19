@@ -52,3 +52,11 @@ Twitch.init({clientId: 'YOUR_CLIENT_ID_HERE', nw: gui}, function(error, status) 
   // the SDK is now loaded with NW.js
 });
 ```
+
+#### Assets
+
+You may use these assets for the Twitch Connect button:
+
+![Connect Light](http://ttv-api.s3.amazonaws.com/assets/connect_light.png)
+
+![Connect Dark](http://ttv-api.s3.amazonaws.com/assets/connect_dark.png)
