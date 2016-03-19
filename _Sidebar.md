@@ -1,6 +1,6 @@
 # Table of Contents
 * **[[Home]]**
-* **Development**
+* **Usage**
   * [[Getting Started]]
   * [[Methods]]
   * [[Events]]
